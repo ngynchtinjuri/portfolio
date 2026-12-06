@@ -1,0 +1,91 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #9cc8e6;
+}
+
+canvas {
+  display: block;
+}
+
+#panel {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 236px;
+  padding: 12px 14px;
+  background: rgba(255, 253, 246, 0.92);
+  border-radius: 16px;
+  font-family: 'Nunito', system-ui, sans-serif;
+  font-size: 13px;
+  color: #3b3a36;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+  user-select: none;
+}
+
+#panel h2 {
+  margin: 0 0 2px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+#panel .sub {
+  font-size: 11px;
+  color: #8a7f6a;
+}
+
+.section {
+  margin: 12px 0 6px;
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8a7f6a;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#panel button {
+  flex: 1 1 45%;
+  border: none;
+  border-radius: 10px;
+  padding: 7px 6px;
+  background: #f0e6cf;
+  font: inherit;
+  font-weight: 700;
+  color: #3b3a36;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+#panel button:hover {
+  background: #e6d6b0;
+  transform: translateY(-1px);
+}
+
+#panel button:active {
+  transform: scale(0.96);
+}
+
+.slider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 2px;
+  margin-bottom: 6px;
+}
+
+.slider input {
+  grid-column: 1 / span 2;
+  width: 100%;
+  accent-color: #6f9a4a;
+}
+
+.val {
+  font-weight: 800;
+  color: #5d8a3a;
+}
